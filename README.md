@@ -1,6 +1,6 @@
 # B 站视频发送
 
-[AstrBot](https://github.com/AstrBotDevs/AstrBot) 插件：有人在 QQ 里发 B 站视频链接或「分享到 QQ」的小程序卡片时，下载视频并发回聊天。为 aiocqhttp（OneBot v11）平台编写，在 [SnowLuma](https://github.com/SnowLuma)（QQ 协议端）上测试。
+[AstrBot](https://github.com/AstrBotDevs/AstrBot) 插件：有人在 QQ 里发 B 站视频链接或「分享到 QQ」的小程序卡片时，下载视频并发回聊天。为 aiocqhttp（OneBot v11）平台编写，在 SnowLuma 上测试。
 
 可以单独用，也可以和[读空气](https://github.com/happycola233/astrbot_plugin_read_the_room)（让 QQ 机器人像群友一样聊天）一起用。
 
