@@ -1,7 +1,7 @@
 name: astrbot_plugin_bilibili_video_sender
 display_name: B 站视频发送
 desc: 有人在 QQ 里发 B 站（哔哩哔哩）视频链接或小程序卡片，机器人就把视频下载好发到聊天里。能选清晰度和大小上限，支持扫码登录、链接里指定清晰度、群聊只在 @ 时解析、拦下消息不交给 AI。
-short_desc: QQ 里有人发 B 站（哔哩哔哩）视频链接或小程序卡片，机器人就把视频发出来。
+short_desc: 把 QQ 里的 B 站（哔哩哔哩）链接和小程序卡片变成视频发出来。
 category: media
 tags:
   - QQ
