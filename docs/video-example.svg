@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 306" width="860" height="306" role="img" aria-labelledby="title desc">
+  <title id="title">从视频链接到聊天视频</title>
+  <desc id="desc">示意图。星屿分享第 2 P 的链接，云朵把这一段湖边日落视频发回聊天。</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#fff4ee"/><stop offset="1" stop-color="#ffe6f0"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#717bd4"/><stop offset=".37" stop-color="#ef98ae"/>
+      <stop offset=".64" stop-color="#ffd396"/><stop offset="1" stop-color="#ffb880"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#ffe0b4"/><stop offset=".48" stop-color="#d799bc"/><stop offset="1" stop-color="#8673b9"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="338" height="190" rx="18"/></clipPath>
+  </defs>
+  <rect width="860" height="306" rx="24" fill="url(#paper)"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#482a43">
+    <g font-size="19" font-weight="600">
+      <text x="43" y="56">星屿分享了链接</text>
+      <text x="480" y="56">云朵发回了视频</text>
+    </g>
+    <rect x="42" y="78" width="337" height="190" rx="18" fill="white"/>
+    <g fill="none" stroke="#e05a8b" stroke-linecap="round" stroke-width="3.2">
+      <path d="M84 128l-4 4a9 9 0 0 1-13-13l7-7a9 9 0 0 1 13 0M82 112l4-4a9 9 0 0 1 13 13l-7 7a9 9 0 0 1-13 0M76 126l14-13"/>
+    </g>
+    <text x="113" y="127" font-size="19" font-weight="600" fill="#c33c78">哔哩哔哩</text>
+    <text x="64" y="176" font-size="25" font-weight="650">周末骑行 · 湖畔日落</text>
+    <text x="65" y="221" font-size="20" fill="#735e70">bilibili.com/video/BV…<tspan fill="#c33c78" font-weight="700">?p=2</tspan></text>
+    <g fill="none" stroke="#cf507b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6">
+      <path d="M409 174h37m-11-11 11 11-11 11"/>
+    </g>
+    <g transform="translate(480 78)" clip-path="url(#frame)">
+      <rect width="338" height="190" fill="url(#sky)"/>
+      <circle cx="235" cy="87" r="26" fill="#fff1b5"/>
+      <path d="M-4 63Q39 49 74 63T148 78Q177 69 204 88T250 96L348 93V130H-4Z" fill="#b37396"/>
+      <path d="M-5 67L29 74 48 86 80 92 126 105 166 100 221 110 260 102 284 89 309 86 338 63V120H-5Z" fill="#745381"/>
+      <path d="M0 106H338V190H0Z" fill="url(#lake)"/>
+      <g stroke-linecap="round" fill="none">
+        <path d="M209 110h47m-34 5h28m-42 6h30m-7 6h26m-42 8h31m-6 7h10m-32 10h14" stroke="#fff3c8" stroke-width="2.5"/>
+        <path d="M31 41h74M7 47h50m208-17h62m-86 6h53" opacity=".65" stroke="#ffccca" stroke-width="2"/>
+        <path d="M195 37q5-2 9 3 3-6 8-6m-34 15q4-2 7 2 3-4 7-4" stroke="#613e6b" stroke-width="1.7"/>
+      </g>
+      <path d="M0 76Q40 106 125 114L0 124ZM338 88L276 111H338Z" fill="#493960"/>
+      <path d="M0 142Q75 141 129 179Q190 191 237 178Q270 172 338 141V192H0Z" fill="#392b51"/>
+      <path d="M0 0H66L38 25 26 52 4 83 0 85ZM0 62l18-4 24 8-30 12ZM14 39l40-14 27 7L31 44Z" fill="#392b51"/>
+      <circle cx="169" cy="95" r="27" fill="#241934" fill-opacity=".51" stroke="#fff" stroke-width="1.6"/>
+      <path d="M162 82v26l21-13Z" fill="#fff" stroke="#fff" stroke-linejoin="round" stroke-width="3"/>
+      <text x="321" y="175" text-anchor="end" font-size="16" font-weight="600" fill="#fff">02:16</text>
+    </g>
+  </g>
+</svg>
