@@ -33,10 +33,15 @@
 | 已经有对话模型，想让机器人学群友的口吻 | [表达学习](https://github.com/happycola233/astrbot_plugin_expression_learner) · 从指定的 QQ 群学说话方式，回复时挑几条作参考。嵌入模型可选 |
 | 用 OpenAI Responses 接入 GPT，想联网搜索又保留插件工具 | [GPT 联网](https://github.com/happycola233/astrbot_plugin_gpt_web) · 让两类工具一起用。其他支持工具调用的模型也能读网页 |
 | QQ 用 aiocqhttp，想把 B 站分享变成能直接播放的视频 | **B 站视频发送**（本页） · 处理链接和小程序卡片。需要 ffmpeg，无需对话模型 |
+| 在 QQ 里画几版插画，或发照片让机器人改图 | [聊天生图](https://github.com/happycola233/astrbot_plugin_chat_painter) · 按编号继续改图。需要 AstrBot 4.30.5+、SnowLuma 和图片服务。[搭配说明](#能把视频截图改成插画吗) |
 
 **只想自动发视频**，单装这个插件即可。可以先用游客模式，不用配置模型或登录 B 站。想让群里少刷视频，打开「群聊里只在 @ 我时解析」。
 
 **机器人平时也参与聊天**，建议保留「拦下解析过的消息」。搭配 [读空气](https://github.com/happycola233/astrbot_plugin_read_the_room) 时，它会在接管的聊天里记下这条消息已经由视频插件处理，避免再接话。希望其他插件也能处理同一条消息时，再考虑关掉拦截。
+
+### 能把视频截图改成插画吗
+
+可以。先装好 **[聊天生图](https://github.com/happycola233/astrbot_plugin_chat_painter)** 并开启改图。自己从视频里截一帧，把截图和「画成水彩」放在同一条 QQ 消息里发给机器人。B 站视频发送不会自动截帧或调用绘图服务。
 
 ## 安装
 
