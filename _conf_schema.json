@@ -32,7 +32,7 @@
     "type": "bool",
     "description": "群聊里只在 @ 我时解析",
     "default": false,
-    "hint": "开启后，群里要 @ 机器人再发链接才会解析。私聊总是解析。"
+    "hint": "开启后，群里要把 @ 机器人和视频链接一起发。小程序卡片可以先分享，再引用卡片并 @ 机器人。私聊不用 @。"
   },
   "block_message": {
     "type": "bool",
@@ -44,7 +44,7 @@
     "type": "bool",
     "description": "解析 QQ 小程序卡片",
     "default": true,
-    "hint": "手机 B 站「分享到 QQ」发出来的卡片。"
+    "hint": "识别从 B 站分享到 QQ 的视频卡片。关闭后，直接分享和引用的卡片都不解析。"
   },
   "notify_mode": {
     "type": "string",

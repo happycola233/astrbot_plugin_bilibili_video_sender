@@ -17,7 +17,7 @@ import urllib.parse
 import qrcode
 from astrbot.api import AstrBotConfig, logger
 from astrbot.api.event import AstrMessageEvent, MessageChain, filter
-from astrbot.api.message_components import At, Image, Json, Plain, Video
+from astrbot.api.message_components import At, Image, Json, Plain, Reply, Video
 from astrbot.api.star import Context, Star, StarTools, register
 
 from .bili import BiliClient, BiliError, TooLargeError
@@ -52,6 +52,15 @@ QN_NAMES = {
 CODEC_RANK = {7: 0, 12: 1, 13: 2}
 
 
+def card_text(components: list) -> str:
+    """Only inspect cards at this level, never nested replies or forwards."""
+    return "\n".join(
+        json.dumps(comp.data, ensure_ascii=False)
+        for comp in components
+        if isinstance(comp, Json)
+    )
+
+
 def stream_urls(stream: dict) -> list[str]:
     """Return a stream's main URL followed by its backup URLs."""
     main = stream.get("base_url") or stream.get("baseUrl") or stream.get("url")
@@ -62,7 +71,7 @@ def stream_urls(stream: dict) -> list[str]:
     PLUGIN_NAME,
     "happycola233",
     "解析 B 站视频链接和小程序卡片，按清晰度和大小上限下载视频发到聊天里",
-    "1.1.0",
+    "1.2.0",
 )
 class BilibiliVideoSender(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
@@ -82,36 +91,29 @@ class BilibiliVideoSender(Star):
 
     @filter.event_message_type(filter.EventMessageType.ALL, priority=200)
     async def on_message(self, event: AstrMessageEvent):
-        """Send the video when a message carries a Bilibili video link.
-
-        Runs before AngelHeart and QQ 消息增强 (priority 100). Only the
-        sender's own text and cards are searched: quoted messages are separate
-        components and merged forwards are not expanded yet, so links in them
-        are left alone.
-
-        Args:
-            event: The incoming message event.
-        """
+        """Prefer the current message. In groups, an explicit @ can select a quoted card."""
         self_id = str(event.get_self_id())
         if str(event.get_sender_id()) == self_id:
             return
         chain = event.get_messages()
+        group = not event.is_private_chat()
+        mentioned = any(isinstance(c, At) and str(c.qq) == self_id for c in chain)
+        if group and self.config.get("group_at_only", False) and not mentioned:
+            return
+
+        parse_cards = self.config.get("parse_card", True)
         texts = [comp.text for comp in chain if isinstance(comp, Plain)]
-        if self.config.get("parse_card", True):
-            texts += [
-                json.dumps(comp.data, ensure_ascii=False)
-                for comp in chain
-                if isinstance(comp, Json)
-            ]
+        if parse_cards:
+            texts.append(card_text(chain))
         text = "\n".join(texts)
         match = LINK_PATTERN.search(text)
+        if not match and group and mentioned and parse_cards:
+            # QQ shares a mini-app as a separate message. Use the exact reply
+            # target supplied by the adapter, never the last card in the group.
+            reply = next((c for c in chain if isinstance(c, Reply)), None)
+            if reply and reply.chain:
+                match = LINK_PATTERN.search(card_text(reply.chain))
         if not match:
-            return
-        if (
-            self.config.get("group_at_only", False)
-            and not event.is_private_chat()
-            and not any(isinstance(c, At) and str(c.qq) == self_id for c in chain)
-        ):
             return
 
         link = match.group(0).rstrip(".,;:!?")
