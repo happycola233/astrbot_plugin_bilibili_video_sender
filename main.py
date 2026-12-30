@@ -71,7 +71,7 @@ def stream_urls(stream: dict) -> list[str]:
     PLUGIN_NAME,
     "happycola233",
     "解析 B 站视频链接和小程序卡片，按清晰度和大小上限下载视频发到聊天里",
-    "1.2.0",
+    "1.2.1",
 )
 class BilibiliVideoSender(Star):
     def __init__(self, context: Context, config: AstrBotConfig):

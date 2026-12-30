@@ -10,7 +10,7 @@ tags:
   - bilibili
   - 视频解析
   - 视频下载
-version: v1.2.0
+version: v1.2.1
 author: happycola233
 repo: https://github.com/happycola233/astrbot_plugin_bilibili_video_sender
 support_platforms:
