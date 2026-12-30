@@ -17,11 +17,13 @@
   <a href="#常见问题">排查</a>
 </p>
 
+用 **aiocqhttp** 接好 QQ，确认 AstrBot 能运行 **ffmpeg**，从[仓库](https://github.com/happycola233/astrbot_plugin_bilibili_video_sender)安装插件。默认收到链接就会处理，无需对话模型。[安装步骤](#安装)
+
 <p align="center">
-  <img src="docs/video-example.svg" width="100%" alt="分享示意。群友发来湖边骑行视频的第 2 P 链接，机器人把这一段作为视频发回群里">
+  <a href="https://www.bilibili.com/video/BV1Ny421Y7Up/"><img src="docs/video-example.svg" width="100%" alt="群友分享影视飓风的 Vision Pro 短视频链接，泡泡发回一条时长 49 秒的 QQ 视频。点击查看 B 站原视频。"></a>
 </p>
 
-<p align="center"><sub>虚构的分享示例。链接里的 p=2 指定第 2 P，省略时默认发第 1 P。</sub></p>
+<p align="center"><sub>分享效果示意 · 影视飓风的 <a href="https://www.bilibili.com/video/BV1Ny421Y7Up/">【动态视频】提了两台Vision Pro后，我们决定整个活…</a> · 49 秒</sub></p>
 
 ## 要装哪些插件
 

@@ -1,52 +1,82 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 306" width="860" height="306" role="img" aria-labelledby="title desc">
-  <title id="title">从视频链接到聊天视频</title>
-  <desc id="desc">示意图。星屿分享第 2 P 的链接，云朵把这一段湖边日落视频发回聊天。</desc>
+  <title id="title">把影视飓风的视频链接发到 QQ</title>
+  <desc id="desc">群友分享影视飓风的「【动态视频】提了两台Vision Pro后，我们决定整个活…」，泡泡发回 49 秒的视频。播放卡片和头显插图为示意。</desc>
   <defs>
     <linearGradient id="paper" x2="1" y2="1">
       <stop stop-color="#fff4ee"/><stop offset="1" stop-color="#ffe6f0"/>
     </linearGradient>
-    <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#717bd4"/><stop offset=".37" stop-color="#ef98ae"/>
-      <stop offset=".64" stop-color="#ffd396"/><stop offset="1" stop-color="#ffb880"/>
+    <linearGradient id="studio" x2=".86" y2="1">
+      <stop stop-color="#172040"/><stop offset=".56" stop-color="#4a4274"/><stop offset="1" stop-color="#bf6887"/>
     </linearGradient>
-    <linearGradient id="lake" x2="0" y2="1">
-      <stop stop-color="#ffe0b4"/><stop offset=".48" stop-color="#d799bc"/><stop offset="1" stop-color="#8673b9"/>
+    <linearGradient id="metal" x2=".15" y2="1">
+      <stop stop-color="#fbfcff"/><stop offset=".35" stop-color="#bbc7d9"/><stop offset=".75" stop-color="#697185"/><stop offset=".92" stop-color="#d4dcea"/><stop offset="1" stop-color="#fdfcff"/>
+    </linearGradient>
+    <linearGradient id="lens" x2=".27" y2="1">
+      <stop stop-color="#95d5ff"/><stop offset=".17" stop-color="#505c83"/>
+      <stop offset=".44" stop-color="#17233d"/><stop offset=".64" stop-color="#0c1023"/>
+      <stop offset=".94" stop-color="#513558"/><stop offset="1" stop-color="#ffabc4"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".85" y2=".5">
+      <stop stop-color="#73d7fb" stop-opacity=".78"/><stop offset=".32" stop-color="#ceefff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#edbaf3" stop-opacity=".04"/><stop offset="1" stop-color="#f382bb" stop-opacity=".7"/>
     </linearGradient>
     <clipPath id="frame"><rect width="338" height="190" rx="18"/></clipPath>
+    <g id="headset">
+      <path d="M-69 3Q-90-75 2-72T69 3" fill="none" stroke="#282538" stroke-width="20"/>
+      <path d="M-69 0Q-87-74 1-70T69 0" fill="none" stroke="url(#metal)" stroke-width="17"/>
+      <path d="M-69-19Q-50-56 0-55T71-22L62 6H-57Z" fill="#333345" stroke="#afa7bd" stroke-width="3"/>
+      <rect x="42" y="-46" width="15" height="9" rx="3" fill="url(#metal)"/>
+      <path d="M-85-10Q-85-46 0-46T85-10Q85 41 41 41C19 41 20 21 0 21S-19 41-41 41Q-85 41-85-10Z" fill="url(#metal)"/>
+      <path d="M-81-9Q-81-41 0-41T81-9Q81 36 42 36C20 36 21 16 0 16S-20 36-42 36Q-81 36-81-9Z" fill="url(#lens)" stroke="#171b2c" stroke-width="2"/>
+      <path d="M-76-14C-64-42 62-43 76-13Q80 8 65 19C62-9-58-3-68 19Q-79 2-76-14Z" fill="url(#glass)"/>
+      <path d="M-73-17Q-54-37-10-36M76-7Q75 10 65 19" fill="none" stroke="#f8fbff" stroke-linecap="round" stroke-width="2.4" opacity=".8"/>
+      <g fill="#181526" stroke="#8e86a8" stroke-width=".7"><circle cx="-56" cy="21" r="3"/><circle cx="56" cy="21" r="3"/></g>
+    </g>
+    <style>
+      .sheet {fill:url(#paper)}
+      .ink {fill:#482a43}
+      .card {fill:white}
+      .account {fill:#b73170}
+      .link {fill:#6e5367}
+      .accent {stroke:#d44d81}
+      @media (prefers-color-scheme: dark) {
+        .sheet {fill:#291f28}
+        .ink {fill:#fff4f7}
+        .card {fill:#3b303e}
+        .account {fill:#ff9fc1}
+        .link {fill:#e8cada}
+        .accent {stroke:#f993b7}
+      }
+    </style>
   </defs>
-  <rect width="860" height="306" rx="24" fill="url(#paper)"/>
-  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#482a43">
+  <rect class="sheet" width="860" height="306" rx="24"/>
+  <g class="ink" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
+    <g font-size="20" font-weight="600">
+      <text x="43" y="56">群友分享了链接</text>
+      <text x="480" y="56">泡泡发回了视频</text>
+    </g>
+    <rect class="card" x="42" y="78" width="337" height="190" rx="18"/>
+    <g class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" transform="translate(77 111) rotate(-42)">
+      <path d="M-4-7h-5a7 7 0 0 0 0 14h5M4-7h5a7 7 0 0 1 0 14H4"/>
+      <path d="M-7 0H7"/>
+    </g>
+    <text class="account" x="105" y="118" font-size="18" font-weight="600">影视飓风</text>
     <g font-size="19" font-weight="600">
-      <text x="43" y="56">星屿分享了链接</text>
-      <text x="480" y="56">云朵发回了视频</text>
+      <text x="55" y="161">【动态视频】提了两台</text>
+      <text x="64" y="191">Vision Pro后，我们决定整个活…</text>
     </g>
-    <rect x="42" y="78" width="337" height="190" rx="18" fill="white"/>
-    <g fill="none" stroke="#e05a8b" stroke-linecap="round" stroke-width="3.2">
-      <path d="M84 128l-4 4a9 9 0 0 1-13-13l7-7a9 9 0 0 1 13 0M82 112l4-4a9 9 0 0 1 13 13l-7 7a9 9 0 0 1-13 0M76 126l14-13"/>
-    </g>
-    <text x="113" y="127" font-size="19" font-weight="600" fill="#c33c78">哔哩哔哩</text>
-    <text x="64" y="176" font-size="25" font-weight="650">周末骑行 · 湖畔日落</text>
-    <text x="65" y="221" font-size="20" fill="#735e70">bilibili.com/video/BV…<tspan fill="#c33c78" font-weight="700">?p=2</tspan></text>
-    <g fill="none" stroke="#cf507b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6">
-      <path d="M409 174h37m-11-11 11 11-11 11"/>
-    </g>
+    <text class="link" x="64" y="239" font-size="17">bilibili.com/video/BV1Ny421Y7Up</text>
+    <path class="accent" d="M409 174h37m-11-11 11 11-11 11" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6"/>
     <g transform="translate(480 78)" clip-path="url(#frame)">
-      <rect width="338" height="190" fill="url(#sky)"/>
-      <circle cx="235" cy="87" r="26" fill="#fff1b5"/>
-      <path d="M-4 63Q39 49 74 63T148 78Q177 69 204 88T250 96L348 93V130H-4Z" fill="#b37396"/>
-      <path d="M-5 67L29 74 48 86 80 92 126 105 166 100 221 110 260 102 284 89 309 86 338 63V120H-5Z" fill="#745381"/>
-      <path d="M0 106H338V190H0Z" fill="url(#lake)"/>
-      <g stroke-linecap="round" fill="none">
-        <path d="M209 110h47m-34 5h28m-42 6h30m-7 6h26m-42 8h31m-6 7h10m-32 10h14" stroke="#fff3c8" stroke-width="2.5"/>
-        <path d="M31 41h74M7 47h50m208-17h62m-86 6h53" opacity=".65" stroke="#ffccca" stroke-width="2"/>
-        <path d="M195 37q5-2 9 3 3-6 8-6m-34 15q4-2 7 2 3-4 7-4" stroke="#613e6b" stroke-width="1.7"/>
-      </g>
-      <path d="M0 76Q40 106 125 114L0 124ZM338 88L276 111H338Z" fill="#493960"/>
-      <path d="M0 142Q75 141 129 179Q190 191 237 178Q270 172 338 141V192H0Z" fill="#392b51"/>
-      <path d="M0 0H66L38 25 26 52 4 83 0 85ZM0 62l18-4 24 8-30 12ZM14 39l40-14 27 7L31 44Z" fill="#392b51"/>
-      <circle cx="169" cy="95" r="27" fill="#241934" fill-opacity=".51" stroke="#fff" stroke-width="1.6"/>
+      <rect width="338" height="190" fill="url(#studio)"/>
+      <path d="M-20 146L190-12h64L-20 184Z" fill="#b0b9ff" opacity=".09"/>
+      <path d="M120 209L361 44v67L225 206Z" fill="#ffbed2" opacity=".14"/>
+      <use href="#headset" transform="translate(247 80) rotate(13) scale(.84)"/>
+      <use href="#headset" transform="translate(96 119) rotate(-13) scale(.98)"/>
+      <circle cx="169" cy="95" r="27" fill="#120e20" fill-opacity=".67" stroke="#fff" stroke-width="1.7"/>
       <path d="M162 82v26l21-13Z" fill="#fff" stroke="#fff" stroke-linejoin="round" stroke-width="3"/>
-      <text x="321" y="175" text-anchor="end" font-size="16" font-weight="600" fill="#fff">02:16</text>
+      <rect x="266" y="151" width="60" height="28" rx="7" fill="#140e1c" opacity=".68"/>
+      <text x="296" y="171" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">00:49</text>
     </g>
   </g>
 </svg>
